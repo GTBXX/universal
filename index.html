@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PIXEL COSMOLOGY / THREE UNIVERSES</title>
+    <link rel="stylesheet" href="styles.css?v=20260429-2138" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <nav class="topbar" aria-label="页面导航">
+          <a href="#composition">OPTICAL</a>
+          <a href="#solar">INFORMATIONAL</a>
+          <a href="#exoplanets">GENERATIVE</a>
+          <a href="#sources">SOURCES</a>
+        </nav>
+
+        <section class="title-block">
+          <p class="kicker">THREE HISTORICAL STATES OF THE OBSERVED UNIVERSE</p>
+          <h1>PIXEL COSMOLOGY / TOPOLOGY OF THE OBSERVED UNIVERSE</h1>
+          <p class="subtitle">宇宙并非被描绘，而是被数据压缩为像素后的拓扑残影。</p>
+        </section>
+      </header>
+
+      <section class="stage optical" id="composition">
+        <div class="stage-copy">
+          <p class="kicker">SECTION 01 / OPTICAL UNIVERSE</p>
+          <h2>光学宇宙</h2>
+          <p class="thesis">宇宙仍然被看见，技术只是透明中介。</p>
+          <p>
+            人类通过望远镜、玻璃、焦距与手绘标记维持和星空的连续关系。这里不是现代宇宙图片，
+            而是一个不稳定的光学视场：有限、柔和、带有暗角。
+          </p>
+          <ol class="events">
+            <li><span>1543</span> Copernicus / heliocentric model</li>
+            <li><span>1609</span> Galileo telescope</li>
+            <li><span>1610</span> Galileo observes Jupiter's moons</li>
+          </ol>
+        </div>
+        <canvas id="opticalCanvas" class="stage-canvas" aria-label="光学宇宙望远镜视野"></canvas>
+      </section>
+
+      <section class="stage informational" id="solar">
+        <div class="stage-copy">
+          <p class="kicker">SECTION 02 / INFORMATIONAL UNIVERSE</p>
+          <h2>信息宇宙 / 数据宇宙</h2>
+          <p class="thesis">宇宙不再被直接看见，而是被编码、处理和可视化。</p>
+          <p>
+            这一幕保留 NASA 宇宙组成数据：普通物质 5%、暗物质 27%、暗能量 68%。
+            波形与频谱是 visual translation，不声明为真实原始观测数据。
+          </p>
+        </div>
+        <div class="data-header">
+          <span>SIGNAL: COSMIC COMPOSITION</span>
+          <span>ORDINARY 5 / DARK MATTER 27 / DARK ENERGY 68</span>
+        </div>
+        <canvas id="informationalCanvas" class="stage-canvas" aria-label="信息宇宙矩阵与频谱"></canvas>
+      </section>
+
+      <section class="stage generative" id="exoplanets">
+        <div class="stage-copy">
+          <p class="kicker">SECTION 03 / GENERATIVE UNIVERSE</p>
+          <h2>生成宇宙</h2>
+          <p class="thesis">宇宙不再只是被观测或被解码，而是由数据与模型不断生成。</p>
+          <p>
+            第三幕尝试连接 NASA Exoplanet Archive。确认行星数量、发现方法与发现年份被压缩为像素密度、
+            扰动方式与时间深度。它不画宇宙对象，只显示数据如何生成拓扑场。
+          </p>
+        </div>
+        <div class="data-header">
+          <span id="liveStatus">LIVE DATA: CONNECTING</span>
+          <span id="topologyStatus">TOPOLOGY: WAITING</span>
+        </div>
+        <canvas id="generativeCanvas" class="stage-canvas" aria-label="生成宇宙像素拓扑场"></canvas>
+      </section>
+
+      <footer class="sources" id="sources">
+        <p class="kicker">SOURCE REGISTER</p>
+        <h2>DATA SOURCES</h2>
+        <p>
+          页面更新时间：2026-04-29。第三幕优先请求 NASA Exoplanet Archive TAP API；
+          如浏览器网络或 CORS 限制导致失败，则使用 <code>staticFallbackData</code>。
+        </p>
+        <a href="https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html" target="_blank" rel="noreferrer">NASA Exoplanet Archive / TAP API</a>
+        <a href="https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html" target="_blank" rel="noreferrer">NASA Exoplanet Archive / PS Column Definitions</a>
+        <a href="https://science.nasa.gov/universe/dark-matter-dark-energy/" target="_blank" rel="noreferrer">NASA Science / Dark Matter and Dark Energy</a>
+      </footer>
+    </main>
+
+    <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
+    <script src="script.js?v=20260429-2138"></script>
+  </body>
+</html>
